@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
 schema_version: 1
 
 context:
@@ -8,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/t/tree_sitter_objc/tree_sitter_objc-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/t/tree_sitter_objc/tree_sitter_objc-${{ version }}.tar.gz
   sha256: ac55aefe8a4f3ea6f1da2a2e05372a4f37100001934e36a81e0f96c4c6252809
 
 build:
